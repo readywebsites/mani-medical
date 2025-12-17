@@ -1,0 +1,172 @@
+<manifest alg="2" build="2015.0.2.310" opt="false" iceEnabled="true" iceMarkupVersion="2" exportTarget="other" domain="www.com" resolutions="1x" timestamp="1440699334488">
+  <folder name="css">
+    <file name="site_global.css" crc="206135255"/>
+    <file name="master_a-master.css" crc="44074231" ref="about:doctor:contact:patient-guide:index:services:articles:sample-article-page"/>
+    <file name="about.css" crc="4007821676" ref="about"/>
+    <file name="iefonts_about.css" crc="3841042240" ref="about"/>
+    <file name="doctor.css" crc="4185402745" ref="doctor"/>
+    <file name="iefonts_doctor.css" crc="527631831" ref="doctor"/>
+    <file name="contact.css" crc="464482605" ref="contact"/>
+    <file name="iefonts_contact.css" crc="4139289114" ref="contact"/>
+    <file name="patient-guide.css" crc="4205076137" ref="patient-guide"/>
+    <file name="iefonts_patient-guide.css" crc="316246591" ref="patient-guide"/>
+    <file name="index.css" crc="34817620" ref="index"/>
+    <file name="iefonts_index.css" crc="4185930165" ref="index"/>
+    <file name="services.css" crc="3794590968" ref="services"/>
+    <file name="iefonts_services.css" crc="3796340290" ref="services"/>
+    <file name="articles.css" crc="4254520233" ref="articles"/>
+    <file name="iefonts_articles.css" crc="340656392" ref="articles"/>
+    <file name="sample-article-page.css" crc="299804881" ref="sample-article-page"/>
+    <file name="iefonts_sample-article-page.css" crc="4146598338" ref="sample-article-page"/>
+  </folder>
+  <folder name="scripts">
+    <file name="jquery-1.8.3.min.js" crc="196614522" ref="phone>index:phone>about:phone>services:phone>patient-guide:phone>doctor:phone>articles:phone>contact:phone>sample-article-page:tablet>index:tablet>about:tablet>services:tablet>patient-guide:tablet>doctor:tablet>articles:tablet>contact:tablet>sample-article-page:index:about:services:patient-guide:doctor:articles:contact:sample-article-page"/>
+    <file name="museutils.js" crc="275725342" ref="phone>index:phone>about:phone>services:phone>patient-guide:phone>doctor:phone>articles:phone>contact:phone>sample-article-page:tablet>index:tablet>about:tablet>services:tablet>patient-guide:tablet>doctor:tablet>articles:tablet>contact:tablet>sample-article-page:index:about:services:patient-guide:doctor:articles:contact:sample-article-page"/>
+    <file name="pie.js" crc="3827607177" ref="phone>index:phone>about:phone>services:phone>patient-guide:phone>doctor:phone>articles:phone>contact:phone>sample-article-page:tablet>index:tablet>about:tablet>services:tablet>patient-guide:tablet>doctor:tablet>articles:tablet>contact:tablet>sample-article-page:index:about:services:patient-guide:doctor:articles:contact:sample-article-page"/>
+    <file name="jquery.musemenu.js" crc="4042164668" ref="phone>index:phone>about:phone>services:phone>patient-guide:phone>doctor:phone>articles:phone>contact:phone>sample-article-page:tablet>index:tablet>about:tablet>services:tablet>patient-guide:tablet>doctor:tablet>articles:tablet>contact:tablet>sample-article-page:index:about:services:patient-guide:doctor:articles:contact:sample-article-page"/>
+    <file name="webpro.js" crc="3883484123" ref="phone>index:phone>about:phone>services:phone>patient-guide:phone>doctor:phone>articles:phone>contact:phone>sample-article-page:tablet>index:tablet>services:tablet>patient-guide:tablet>contact:index:about:services:patient-guide:contact"/>
+    <file name="musewpslideshow.js" crc="360574455" ref="phone>index:phone>about:phone>services:phone>patient-guide:phone>doctor:phone>articles:phone>contact:phone>sample-article-page:tablet>index:tablet>services:index:about:services:patient-guide"/>
+    <file name="jquery.museoverlay.js" crc="342093292" ref="phone>index:phone>about:phone>services:phone>patient-guide:phone>doctor:phone>articles:phone>contact:phone>sample-article-page:tablet>index:tablet>services:index:about:services:patient-guide"/>
+    <file name="touchswipe.js" crc="4218319045" ref="phone>index:phone>about:phone>services:phone>patient-guide:phone>doctor:phone>articles:phone>contact:phone>sample-article-page:tablet>index:tablet>services:index:about:services:patient-guide"/>
+    <file name="jquery.watch.js" crc="3999102769" ref="phone>index:phone>about:phone>services:phone>patient-guide:phone>doctor:phone>articles:phone>contact:phone>sample-article-page:tablet>index:tablet>about:tablet>services:tablet>patient-guide:tablet>doctor:tablet>articles:tablet>contact:tablet>sample-article-page:index:about:services:patient-guide:doctor:articles:contact:sample-article-page"/>
+    <file name="jquery.musepolyfill.bgsize.js" crc="185257658" ref="phone>index:phone>about:phone>services:phone>patient-guide:phone>doctor:phone>articles:phone>contact:phone>sample-article-page:tablet>index:tablet>about:tablet>services:tablet>patient-guide:tablet>doctor:tablet>articles:tablet>contact:tablet>sample-article-page:index:about:services:patient-guide:doctor:articles:contact:sample-article-page"/>
+    <file name="form_check.php" crc="3932029206" ref="phone>index:phone>services:phone>contact:tablet>index:tablet>services:tablet>contact:index:services:contact"/>
+    <file name="form_throttle.php" crc="314685628" ref="phone>index:phone>services:phone>contact:tablet>index:tablet>services:tablet>contact:index:services:contact"/>
+    <file name="form_process.php" crc="401030677" ref="phone>index:phone>services:phone>contact:tablet>index:tablet>services:tablet>contact:index:services:contact"/>
+    <file name="form-u21658.php" crc="4227118479" ref="phone>index"/>
+    <file name="html5shiv.js" crc="4241844378" ref="phone>index:phone>about:phone>services:phone>patient-guide:phone>doctor:phone>articles:phone>contact:phone>sample-article-page:tablet>index:tablet>about:tablet>services:tablet>patient-guide:tablet>doctor:tablet>articles:tablet>contact:tablet>sample-article-page:index:about:services:patient-guide:doctor:articles:contact:sample-article-page"/>
+    <file name="form-u21841.php" crc="3929117187" ref="phone>services"/>
+    <file name="musewpdisclosure.js" crc="404074387" ref="phone>patient-guide:tablet>patient-guide:patient-guide"/>
+    <file name="form-u22031.php" crc="215321939" ref="phone>contact"/>
+    <file name="museredirect.js" crc="3899419633" ref="tablet>index:tablet>about:tablet>services:tablet>patient-guide:tablet>doctor:tablet>articles:tablet>contact:tablet>sample-article-page:index:about:services:patient-guide:doctor:articles:contact:sample-article-page"/>
+    <file name="jquery.scrolleffects.js" crc="206645848" ref="tablet>index:tablet>about:tablet>services:tablet>patient-guide:tablet>doctor:tablet>articles:tablet>contact:tablet>sample-article-page:index"/>
+    <file name="form-u20688.php" crc="4242606839" ref="tablet>index"/>
+    <file name="form-u20904.php" crc="334181125" ref="tablet>services"/>
+    <file name="form-u21078.php" crc="311256929" ref="tablet>contact"/>
+    <file name="form-u16822.php" crc="4187516456" ref="index"/>
+    <file name="form-u22482.php" crc="4278006921" ref="services"/>
+    <file name="form-u19457.php" crc="133052680" ref="contact"/>
+  </folder>
+  <folder name="images">
+    <file name="heart2886.png" crc="3830517349" seo="true" ref="phone>index:phone>about:phone>services:phone>patient-guide:phone>doctor:phone>articles:phone>contact:phone>sample-article-page:tablet>index:tablet>about:tablet>services:tablet>patient-guide:tablet>doctor:tablet>articles:tablet>contact:tablet>sample-article-page:index:about:services:patient-guide:doctor:articles:contact:sample-article-page"/>
+    <file name="menu 1.png" crc="4283464564" ref="phone>index"/>
+    <file name="close.png" crc="150339794" ref="phone>index"/>
+    <file name="1920 x 890.jpg" crc="383619323" seo="true" ref="phone>index:tablet>index:index"/>
+    <file name="blank.gif" crc="4208392903" ref="phone>index:tablet>index:index:patient-guide"/>
+    <file name="loading.gif" crc="3815509949" ref="phone>index:tablet>index:index:patient-guide"/>
+    <file name="400 x 400-u21548-fr.jpg" crc="3815085075" ref="phone>index:phone>services:phone>doctor:phone>articles:tablet>index:tablet>services:tablet>doctor:tablet>articles:index:services:doctor:articles"/>
+    <file name="400 x 400-u21548-r-fr.png" crc="3984979839" ref="phone>index:phone>services:phone>doctor:phone>articles:tablet>index:tablet>services:tablet>doctor:tablet>articles:index:services:doctor:articles"/>
+    <file name="1920 x 700-u21562-fr.png" crc="3870788603" ref="phone>index:phone>services:tablet>index:tablet>services:index:about:services"/>
+    <file name="400 x 400-u21580-fr.jpg" crc="95516680" ref="phone>index:phone>sample-article-page:tablet>index:tablet>sample-article-page:index:sample-article-page"/>
+    <file name="u21682-17.png" crc="3774666075" ref="phone>index"/>
+    <file name="u21682-17-r.png" crc="4151530872" ref="phone>index"/>
+    <file name="u21682-17-m.png" crc="4151530872" ref="phone>index"/>
+    <file name="u21682-17-fs.png" crc="3774666075" ref="phone>index"/>
+    <file name="400 x 400-u21705-fr.jpg" crc="197663580" ref="phone>index:tablet>index:index:about"/>
+    <file name="1920 x 620.jpg" crc="3870481982" ref="phone>about:phone>services:phone>patient-guide:phone>doctor:phone>articles:phone>contact:tablet>about:tablet>services:tablet>patient-guide:tablet>doctor:tablet>articles:tablet>contact:about:services:patient-guide:doctor:articles:contact"/>
+    <file name="u21860-17.png" crc="3774666075" ref="phone>services"/>
+    <file name="u21860-17-r.png" crc="4151530872" ref="phone>services"/>
+    <file name="u21860-17-m.png" crc="4151530872" ref="phone>services"/>
+    <file name="u21860-17-fs.png" crc="3774666075" ref="phone>services"/>
+    <file name="01.png" crc="4251404199" ref="phone>patient-guide:tablet>patient-guide:patient-guide"/>
+    <file name="04.png" crc="4003677791" ref="phone>patient-guide:tablet>patient-guide:patient-guide"/>
+    <file name="u22043-17.png" crc="3774666075" ref="phone>contact"/>
+    <file name="u22043-17-r.png" crc="4151530872" ref="phone>contact"/>
+    <file name="u22043-17-m.png" crc="4151530872" ref="phone>contact"/>
+    <file name="u22043-17-fs.png" crc="3774666075" ref="phone>contact"/>
+    <file name="800 x 500-u22074-fr.jpg" crc="481535284" ref="phone>sample-article-page"/>
+    <file name="u20716-17.png" crc="3774666075" ref="tablet>index"/>
+    <file name="u20716-17-r.png" crc="4151530872" ref="tablet>index"/>
+    <file name="u20716-17-m.png" crc="4151530872" ref="tablet>index"/>
+    <file name="u20716-17-fs.png" crc="3774666075" ref="tablet>index"/>
+    <file name="u20909-17.png" crc="3774666075" ref="tablet>services"/>
+    <file name="u20909-17-r.png" crc="4151530872" ref="tablet>services"/>
+    <file name="u20909-17-m.png" crc="4151530872" ref="tablet>services"/>
+    <file name="u20909-17-fs.png" crc="3774666075" ref="tablet>services"/>
+    <file name="u21097-17.png" crc="3774666075" ref="tablet>contact"/>
+    <file name="u21097-17-r.png" crc="4151530872" ref="tablet>contact"/>
+    <file name="u21097-17-m.png" crc="4151530872" ref="tablet>contact"/>
+    <file name="u21097-17-fs.png" crc="3774666075" ref="tablet>contact"/>
+    <file name="800 x 500.jpg" crc="4101006270" ref="tablet>sample-article-page:sample-article-page"/>
+    <file name="335 x 428-u16511-fr.png" crc="231616383" ref="index:about:services"/>
+    <file name="u16827-17.png" crc="271416334" ref="index"/>
+    <file name="u16827-17-r.png" crc="102004949" ref="index"/>
+    <file name="u16827-17-m.png" crc="102004949" ref="index"/>
+    <file name="u16827-17-fs.png" crc="271416334" ref="index"/>
+    <file name="400 x 400.jpg" crc="231276763" seo="true" ref="index:patient-guide"/>
+    <file name="u22483-17.png" crc="271416334" ref="services"/>
+    <file name="u22483-17-r.png" crc="102004949" ref="services"/>
+    <file name="u22483-17-m.png" crc="102004949" ref="services"/>
+    <file name="u22483-17-fs.png" crc="271416334" ref="services"/>
+    <file name="u19459-17.png" crc="3774666075" ref="contact"/>
+    <file name="u19459-17-r.png" crc="4151530872" ref="contact"/>
+    <file name="u19459-17-m.png" crc="4151530872" ref="contact"/>
+    <file name="u19459-17-fs.png" crc="3774666075" ref="contact"/>
+  </folder>
+  <folder name="tablet">
+    <folder name="css">
+      <file name="master_a-master.css" crc="28174542" ref="tablet>index:tablet>contact:tablet>about:tablet>articles:tablet>doctor:tablet>patient-guide:tablet>services:tablet>sample-article-page"/>
+      <file name="index.css" crc="243684833" ref="tablet>index"/>
+      <file name="iefonts_index.css" crc="136986872" ref="tablet>index"/>
+      <file name="contact.css" crc="459082491" ref="tablet>contact"/>
+      <file name="iefonts_contact.css" crc="152404100" ref="tablet>contact"/>
+      <file name="about.css" crc="364879367" ref="tablet>about"/>
+      <file name="iefonts_about.css" crc="4152702102" ref="tablet>about"/>
+      <file name="articles.css" crc="37373924" ref="tablet>articles"/>
+      <file name="iefonts_articles.css" crc="368544982" ref="tablet>articles"/>
+      <file name="doctor.css" crc="448236341" ref="tablet>doctor"/>
+      <file name="iefonts_doctor.css" crc="3957581656" ref="tablet>doctor"/>
+      <file name="patient-guide.css" crc="469285629" ref="tablet>patient-guide"/>
+      <file name="iefonts_patient-guide.css" crc="178089775" ref="tablet>patient-guide"/>
+      <file name="services.css" crc="235980192" ref="tablet>services"/>
+      <file name="iefonts_services.css" crc="3767495240" ref="tablet>services"/>
+      <file name="sample-article-page.css" crc="330169870" ref="tablet>sample-article-page"/>
+      <file name="iefonts_sample-article-page.css" crc="4064065102" ref="tablet>sample-article-page"/>
+    </folder>
+    <file name="index.html" crc="245490419" seo="true" mt="1440699319638" redirect="true"/>
+    <file name="about.html" crc="483241153" seo="true" mt="1440698708944" redirect="true"/>
+    <file name="services.html" crc="3874678180" seo="true" mt="1440699319645" redirect="true"/>
+    <file name="patient-guide.html" crc="512127136" seo="true" mt="1440698797233" redirect="true"/>
+    <file name="doctor.html" crc="3779248474" seo="true" mt="1440699319637" redirect="true"/>
+    <file name="articles.html" crc="3996139325" seo="true" mt="1440699319556" redirect="true"/>
+    <file name="contact.html" crc="442764607" seo="true" mt="1440698865512" redirect="true"/>
+    <file name="sample-article-page.html" crc="3772737479" seo="true" mt="1440699319500" redirect="true"/>
+  </folder>
+  <folder name="phone">
+    <folder name="css">
+      <file name="master_a-master.css" crc="125580152" ref="phone>sample-article-page:phone>index:phone>articles:phone>doctor:phone>about:phone>contact:phone>services:phone>patient-guide"/>
+      <file name="sample-article-page.css" crc="191525391" ref="phone>sample-article-page"/>
+      <file name="iefonts_sample-article-page.css" crc="245879970" ref="phone>sample-article-page"/>
+      <file name="index.css" crc="124825818" ref="phone>index"/>
+      <file name="iefonts_index.css" crc="3789994466" ref="phone>index"/>
+      <file name="articles.css" crc="3976306172" ref="phone>articles"/>
+      <file name="iefonts_articles.css" crc="264178568" ref="phone>articles"/>
+      <file name="doctor.css" crc="318831867" ref="phone>doctor"/>
+      <file name="iefonts_doctor.css" crc="531682299" ref="phone>doctor"/>
+      <file name="about.css" crc="4082089833" ref="phone>about"/>
+      <file name="iefonts_about.css" crc="4103789009" ref="phone>about"/>
+      <file name="contact.css" crc="3996364738" ref="phone>contact"/>
+      <file name="iefonts_contact.css" crc="475753240" ref="phone>contact"/>
+      <file name="services.css" crc="3930876340" ref="phone>services"/>
+      <file name="iefonts_services.css" crc="4053017268" ref="phone>services"/>
+      <file name="patient-guide.css" crc="79749386" ref="phone>patient-guide"/>
+      <file name="iefonts_patient-guide.css" crc="67580435" ref="phone>patient-guide"/>
+    </folder>
+    <file name="index.html" crc="17737965" seo="true" mt="1440699319646" redirect="true"/>
+    <file name="about.html" crc="3782500037" seo="true" mt="1440699026556" redirect="true"/>
+    <file name="services.html" crc="92428164" seo="true" mt="1440699319643" redirect="true"/>
+    <file name="patient-guide.html" crc="4135691081" seo="true" mt="1440699116554" redirect="true"/>
+    <file name="doctor.html" crc="4001095342" seo="true" mt="1440699319580" redirect="true"/>
+    <file name="articles.html" crc="105161105" seo="true" mt="1440699319539" redirect="true"/>
+    <file name="contact.html" crc="3925384479" seo="true" mt="1440699201857" redirect="true"/>
+    <file name="sample-article-page.html" crc="4188076223" seo="true" mt="1440699319600" redirect="true"/>
+  </folder>
+  <file name="index.html" crc="3849110319" seo="true" mt="1440699319640" redirect="true"/>
+  <file name="about.html" crc="392214061" seo="true" mt="1440699319564" redirect="true"/>
+  <file name="services.html" crc="4057834304" seo="true" mt="1440699319634" redirect="true"/>
+  <file name="patient-guide.html" crc="4059946367" seo="true" mt="1440697242430" redirect="true"/>
+  <file name="doctor.html" crc="183033990" seo="true" mt="1440699319605" redirect="true"/>
+  <file name="articles.html" crc="4156027846" seo="true" mt="1440699319642" redirect="true"/>
+  <file name="contact.html" crc="282561054" seo="true" mt="1440698403886" redirect="true"/>
+  <file name="sample-article-page.html" crc="395261302" seo="true" mt="1440699319594" redirect="true"/>
+</manifest>

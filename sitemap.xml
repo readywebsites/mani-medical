@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>http://www.com/images/heart2886.png</loc>
+    <lastmod>2015-08-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>http://www.com/images/1920%20x%20890.jpg</loc>
+    <lastmod>2015-08-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>http://www.com/images/400%20x%20400.jpg</loc>
+    <lastmod>2015-08-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>http://www.com/index.html</loc>
+    <lastmod>2015-08-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" media="only screen and (max-device-width: 370px)" href="http://www.com/phone/index.html"/>
+    <xhtml:link rel="alternate" media="only screen and (max-device-width: 960px)" href="http://www.com/tablet/index.html"/>
+  </url>
+  <url>
+    <loc>http://www.com/about.html</loc>
+    <lastmod>2015-08-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" media="only screen and (max-device-width: 370px)" href="http://www.com/phone/about.html"/>
+    <xhtml:link rel="alternate" media="only screen and (max-device-width: 960px)" href="http://www.com/tablet/about.html"/>
+  </url>
+  <url>
+    <loc>http://www.com/services.html</loc>
+    <lastmod>2015-08-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" media="only screen and (max-device-width: 370px)" href="http://www.com/phone/services.html"/>
+    <xhtml:link rel="alternate" media="only screen and (max-device-width: 960px)" href="http://www.com/tablet/services.html"/>
+  </url>
+  <url>
+    <loc>http://www.com/patient-guide.html</loc>
+    <lastmod>2015-08-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" media="only screen and (max-device-width: 370px)" href="http://www.com/phone/patient-guide.html"/>
+    <xhtml:link rel="alternate" media="only screen and (max-device-width: 960px)" href="http://www.com/tablet/patient-guide.html"/>
+  </url>
+  <url>
+    <loc>http://www.com/doctor.html</loc>
+    <lastmod>2015-08-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" media="only screen and (max-device-width: 370px)" href="http://www.com/phone/doctor.html"/>
+    <xhtml:link rel="alternate" media="only screen and (max-device-width: 960px)" href="http://www.com/tablet/doctor.html"/>
+  </url>
+  <url>
+    <loc>http://www.com/articles.html</loc>
+    <lastmod>2015-08-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" media="only screen and (max-device-width: 370px)" href="http://www.com/phone/articles.html"/>
+    <xhtml:link rel="alternate" media="only screen and (max-device-width: 960px)" href="http://www.com/tablet/articles.html"/>
+  </url>
+  <url>
+    <loc>http://www.com/contact.html</loc>
+    <lastmod>2015-08-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" media="only screen and (max-device-width: 370px)" href="http://www.com/phone/contact.html"/>
+    <xhtml:link rel="alternate" media="only screen and (max-device-width: 960px)" href="http://www.com/tablet/contact.html"/>
+  </url>
+  <url>
+    <loc>http://www.com/sample-article-page.html</loc>
+    <lastmod>2015-08-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" media="only screen and (max-device-width: 370px)" href="http://www.com/phone/sample-article-page.html"/>
+    <xhtml:link rel="alternate" media="only screen and (max-device-width: 960px)" href="http://www.com/tablet/sample-article-page.html"/>
+  </url>
+</urlset>
